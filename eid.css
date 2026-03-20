@@ -1,0 +1,46 @@
+/* Reset some default styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0b3d2e;
+    color: white;
+}
+
+/* Main container */
+div {
+    margin-top: 100px;
+}
+
+/* Heading style */
+h1 {
+    font-size: 60px;
+    color: gold;
+}
+
+/* Paragraphs */
+p {
+    font-size: 22px;
+}
+
+/* Button style */
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: gold;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: orange;
+}
+
+/* Footer */
+footer {
+    margin-top: 80px;
+    font-size: 14px;
+}
